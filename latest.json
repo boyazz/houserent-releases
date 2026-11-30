@@ -1,0 +1,10 @@
+{
+    "versionCode":  12,
+    "versionName":  "1.2.4",
+    "apkFileName":  "HouseRent-v1.2.4.apk",
+    "sha256":  "f598614a46fba7d90891f135b56ee338f2f4642974865ee38ed31bf4038e479e",
+    "fileSizeBytes":  2253281,
+    "releaseNotes":  "客户端安全加固：全面加密内置节点/域名/接口地址、加强代码混淆并禁止系统备份私有数据",
+    "publishedAt":  "2026-12-01 00:32:51",
+    "mandatory":  false
+}

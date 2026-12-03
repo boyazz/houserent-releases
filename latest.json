@@ -1,10 +1,10 @@
 {
-    "versionCode":  12,
-    "versionName":  "1.2.4",
-    "apkFileName":  "HouseRent-v1.2.4.apk",
-    "sha256":  "f598614a46fba7d90891f135b56ee338f2f4642974865ee38ed31bf4038e479e",
+    "versionCode":  13,
+    "versionName":  "1.2.5",
+    "apkFileName":  "HouseRent-v1.2.5.apk",
+    "sha256":  "cf83380b090308edcb28765bc9cafae66ce694b48c0370debc636246f6f3856a",
     "fileSizeBytes":  2253281,
-    "releaseNotes":  "客户端安全加固：全面加密内置节点/域名/接口地址、加强代码混淆并禁止系统备份私有数据",
-    "publishedAt":  "2026-12-01 00:32:51",
+    "releaseNotes":  "1. Gitee 升级链路切换为 Release 附件直链，大幅提升下载速度；2. 放宽并发测速超时至 4s/7s，提升弱网命中率；3. 升级检测与下载全面切换至三平台公开仓，自建节点专注认证与云同步；4. 修复编译期加密端点缓存问题，确保每次构建轮换独立随机密钥。",
+    "publishedAt":  "2026-12-04 01:25:41",
     "mandatory":  false
 }

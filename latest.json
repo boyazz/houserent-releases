@@ -1,10 +1,10 @@
 {
-    "versionCode":  13,
-    "versionName":  "1.2.5",
-    "apkFileName":  "HouseRent-v1.2.5.apk",
-    "sha256":  "cf83380b090308edcb28765bc9cafae66ce694b48c0370debc636246f6f3856a",
+    "versionCode":  14,
+    "versionName":  "1.2.6",
+    "apkFileName":  "HouseRent-v1.2.6.apk",
+    "sha256":  "e4f196cb91bb2a15e3d56d4eca53c4d218d0a3e4a0cc319da5cc21875107adb5",
     "fileSizeBytes":  2253281,
-    "releaseNotes":  "1. Gitee 升级链路切换为 Release 附件直链，大幅提升下载速度；2. 放宽并发测速超时至 4s/7s，提升弱网命中率；3. 升级检测与下载全面切换至三平台公开仓，自建节点专注认证与云同步；4. 修复编译期加密端点缓存问题，确保每次构建轮换独立随机密钥。",
-    "publishedAt":  "2026-12-04 01:25:41",
+    "releaseNotes":  "1. 修复逾期房源退租结算后仍在首页、角标、通知栏、待收汇总及详情页显示逾期的问题；2. 退租结算勾选自动作废时，同步作废该租约全部未收款账单（含已逾期账单）；3. 历史已退租未作废账单在详情页显示为已退租状态。",
+    "publishedAt":  "2026-12-15 15:13:27",
     "mandatory":  false
 }

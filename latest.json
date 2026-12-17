@@ -1,10 +1,10 @@
 {
-    "versionCode":  14,
-    "versionName":  "1.2.6",
-    "apkFileName":  "HouseRent-v1.2.6.apk",
-    "sha256":  "e4f196cb91bb2a15e3d56d4eca53c4d218d0a3e4a0cc319da5cc21875107adb5",
+    "versionCode":  15,
+    "versionName":  "1.2.7",
+    "apkFileName":  "HouseRent-v1.2.7.apk",
+    "sha256":  "5c00e3bdc5324af30fc45e47a038c9e3cb7d866128035099c6037c4f9d789b17",
     "fileSizeBytes":  2253281,
-    "releaseNotes":  "1. 修复逾期房源退租结算后仍在首页、角标、通知栏、待收汇总及详情页显示逾期的问题；2. 退租结算勾选自动作废时，同步作废该租约全部未收款账单（含已逾期账单）；3. 历史已退租未作废账单在详情页显示为已退租状态。",
-    "publishedAt":  "2026-12-15 15:13:27",
+    "releaseNotes":  "1. 修复房源提前退租后新建租约，房源列表页仍将旧租约未付账单显示为逾期提醒的问题；2. 收紧房源详情页账单在租状态判定，避免孤立历史账单误标逾期。",
+    "publishedAt":  "2026-12-17 23:10:25",
     "mandatory":  false
 }

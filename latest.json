@@ -1,10 +1,10 @@
 {
-    "versionCode":  15,
-    "versionName":  "1.2.7",
-    "apkFileName":  "HouseRent-v1.2.7.apk",
-    "sha256":  "5c00e3bdc5324af30fc45e47a038c9e3cb7d866128035099c6037c4f9d789b17",
-    "fileSizeBytes":  2253281,
-    "releaseNotes":  "1. 修复房源提前退租后新建租约，房源列表页仍将旧租约未付账单显示为逾期提醒的问题；2. 收紧房源详情页账单在租状态判定，避免孤立历史账单误标逾期。",
-    "publishedAt":  "2026-12-17 23:10:25",
+    "versionCode":  16,
+    "versionName":  "1.2.8",
+    "apkFileName":  "HouseRent-v1.2.8.apk",
+    "sha256":  "56f1bd6dad82ef870e2f384bcb5a4bbf5c3c933f8e44749121ecff5300ad8c9b",
+    "fileSizeBytes":  2269665,
+    "releaseNotes":  "1. 优化多源并发更新检测速度与稳定性，显著缩短检查更新等待时间；2. 修复恢复云端历史备份时可能残留本地后续新建记录的问题；3. 优化账号登录态失效自动处理与云端历史备份同步一致性。",
+    "publishedAt":  "2026-12-26 23:44:48",
     "mandatory":  false
 }
